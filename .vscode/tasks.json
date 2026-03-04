@@ -1,0 +1,49 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build ESP32 Custom",
+            "type": "shell",
+            "command": "arduino-cli compile --fqbn esp32:esp32:esp32 --build-path .\\build\\ --verbose -j 5 ${file}",
+            "problemMatcher": []
+        },
+        {
+            "label": "Upload ESP32 Custom",
+            "type": "shell",
+            "command": "arduino-cli upload --fqbn esp32:esp32:esp32 --input-dir .\\build\\ -p ${input:port} --verbose ",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build ESP32",
+            "type": "shell",
+            "command": "arduino-cli compile --fqbn esp32:esp32:esp32 --build-path .\\python_mediapipe\\esp32\\esp32_full_system\\build\\ --verbose -j 10 python_mediapipe\\esp32\\esp32_full_system",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Upload ESP32",
+            "type": "shell",
+            "command": "arduino-cli upload --fqbn esp32:esp32:esp32 --input-dir .\\python_mediapipe\\esp32\\esp32_full_system\\build\\ -p ${input:port} --verbose ",
+            "problemMatcher": []
+        },
+        {
+            "label": "Board List",
+            "type": "shell",
+            "command": "arduino-cli board list ",
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "port",
+            "type": "promptString",
+            "description": "Select the COM port for uploading",
+            "default": "COM3"
+        }
+    ]
+}

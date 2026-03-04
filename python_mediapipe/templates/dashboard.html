@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Dashboard - Real-Time Analytics</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+    <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="dashboard-container">
+                <div class="header-content">
+                    <div class="logo-container">
+                        <div class="logo-icon">💪</div>
+                        <h1 class="logo-text">Fitness Analytics</h1>
+                    </div>
+                    <div class="connection-status">
+                        <span class="status-dot" id="statusDot"></span>
+                        <span class="status-text" id="statusText">Connecting...</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Stats Cards -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🏋️</div>
+                    <div class="stat-info">
+                        <h3 class="stat-value" id="totalWorkouts">0</h3>
+                        <p class="stat-label">Total Workouts</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-info">
+                        <h3 class="stat-value" id="totalReps">0</h3>
+                        <p class="stat-label">Total Reps</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Charts Section -->
+            <section class="charts-grid">
+                <div class="chart-card">
+                    <h2 class="chart-title">📈 Workout History (Last 10 Sessions)</h2>
+                    <canvas id="workoutHistoryChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h2 class="chart-title">🎯 Exercise Distribution</h2>
+                    <canvas id="exerciseDistChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Health Metrics Charts -->
+            <section class="charts-grid">
+                <div class="chart-card">
+                    <h2 class="chart-title">❤️ Heart Rate Trend (Last 10 Sessions)</h2>
+                    <div class="chart-legend">
+                        <span class="zone-badge zone-resting">🟢 Resting: &lt;100</span>
+                        <span class="zone-badge zone-moderate">🟡 Moderate: 100-140</span>
+                        <span class="zone-badge zone-intense">🔴 Intense: &gt;140</span>
+                    </div>
+                    <canvas id="heartRateChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h2 class="chart-title">💧 SpO2 Trend (Last 10 Sessions)</h2>
+                    <div class="chart-legend">
+                        <span class="zone-badge zone-excellent">🟢 Excellent: ≥98%</span>
+                        <span class="zone-badge zone-good">🟡 Good: 95-97%</span>
+                        <span class="zone-badge zone-low">🔴 Low: &lt;95%</span>
+                    </div>
+                    <canvas id="spo2Chart"></canvas>
+                </div>
+            </section>
+
+            <!-- Session History Table -->
+            <section class="history-section">
+                <h2 class="section-title">Recent Sessions</h2>
+                <div class="table-container">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Date & Time</th>
+                                <th>Exercise</th>
+                                <th>Sets</th>
+                                <th>Reps/Set</th>
+                                <th>Total Reps</th>
+                                <th>Avg HR</th>
+                                <th>Avg SpO2</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyTableBody">
+                            <tr>
+                                <td colspan="7" class="loading-cell">Loading data...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination Controls -->
+                <div class="pagination-controls">
+                    <button class="pagination-btn" id="prevPageBtn" onclick="changePage(-1)">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                            <path d="M8 10L4 6L8 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Previous
+                    </button>
+
+                    <div class="pagination-info">
+                        <span id="pageInfo">Page 1 of 1</span>
+                    </div>
+
+                    <button class="pagination-btn" id="nextPageBtn" onclick="changePage(1)">
+                        Next
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                            <path d="M4 2L8 6L4 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>&copy; 2026 Fitness Tracker - Real-Time Analytics Dashboard</p>
+        </footer>
+    </div>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+
+</html>

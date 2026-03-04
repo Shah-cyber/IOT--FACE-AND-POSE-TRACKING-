@@ -1,0 +1,533 @@
+[
+  {
+    "date": "2026-01-29 10:38:25",
+    "exercise": "bicep_curl",
+    "sets": 1,
+    "reps_per_set": 5,
+    "total_reps": 5,
+    "avg_hr": 0,
+    "avg_spo2": 0
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-29 10:38:25",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 4,
+    "date": "2026-01-29 10:36:46",
+    "reps_per_set": 4,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 4,
+    "date": "2026-01-29 09:50:10",
+    "reps_per_set": 4,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 4,
+    "date": "2026-01-29 09:47:52",
+    "reps_per_set": 4,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-28 16:30:56",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-28 02:27:36",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 87,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-27 17:15:46",
+    "reps_per_set": 1,
+    "avg_spo2": 94,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-27 16:19:20",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-27 16:13:35",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-27 16:06:08",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 2,
+    "date": "2026-01-27 15:42:48",
+    "reps_per_set": 2,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 2,
+    "date": "2026-01-27 15:18:47",
+    "reps_per_set": 2,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 133,
+    "total_reps": 10,
+    "sets": 1,
+    "date": "2026-01-27 00:54:26",
+    "reps_per_set": 10,
+    "avg_spo2": 91,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 137,
+    "total_reps": 3,
+    "sets": 1,
+    "date": "2026-01-26 23:40:01",
+    "reps_per_set": 3,
+    "avg_spo2": 96,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 166,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 20:28:29",
+    "reps_per_set": 1,
+    "avg_spo2": 72,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 159,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 20:10:17",
+    "reps_per_set": 1,
+    "avg_spo2": 95,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 147,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 19:59:14",
+    "reps_per_set": 1,
+    "avg_spo2": 74,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 139,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 19:55:18",
+    "reps_per_set": 1,
+    "avg_spo2": 77,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 137,
+    "total_reps": 2,
+    "sets": 1,
+    "date": "2026-01-26 19:31:18",
+    "reps_per_set": 2,
+    "avg_spo2": 78,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 159,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 19:23:35",
+    "reps_per_set": 1,
+    "avg_spo2": 69,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 153,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 17:14:13",
+    "reps_per_set": 1,
+    "avg_spo2": 64,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 135,
+    "total_reps": 2,
+    "sets": 1,
+    "date": "2026-01-26 15:39:08",
+    "reps_per_set": 2,
+    "avg_spo2": 78,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 131,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-26 15:07:29",
+    "reps_per_set": 1,
+    "avg_spo2": 81,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 144,
+    "total_reps": 2,
+    "sets": 1,
+    "date": "2026-01-26 03:09:04",
+    "reps_per_set": 2,
+    "avg_spo2": 73,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 2,
+    "date": "2026-01-26 02:39:16",
+    "reps_per_set": 2,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 3,
+    "date": "2026-01-26 02:26:48",
+    "reps_per_set": 3,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 3,
+    "date": "2026-01-26 02:24:23",
+    "reps_per_set": 3,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 168,
+    "total_reps": 2,
+    "sets": 1,
+    "date": "2026-01-26 02:21:29",
+    "reps_per_set": 2,
+    "avg_spo2": 39,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 2,
+    "date": "2026-01-26 02:10:33",
+    "reps_per_set": 2,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 2,
+    "date": "2026-01-26 02:10:33",
+    "reps_per_set": 2,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 2,
+    "date": "2026-01-26 02:09:32",
+    "reps_per_set": 2,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 143,
+    "total_reps": 2,
+    "sets": 1,
+    "date": "2026-01-26 02:09:32",
+    "reps_per_set": 2,
+    "avg_spo2": 67,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-25 17:00:44",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-25 17:00:36",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 167,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-25 16:46:40",
+    "reps_per_set": 1,
+    "avg_spo2": 89,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 138,
+    "total_reps": 1,
+    "sets": 1,
+    "date": "2026-01-25 16:46:40",
+    "reps_per_set": 1,
+    "avg_spo2": 43,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-25 16:12:18",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-25 16:12:17",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-25 13:39:53",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-25 13:39:52",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 13:20:06",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 13:20:05",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 04:19:52",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 04:19:51",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 03:55:36",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 03:55:36",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 03:51:53",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 10,
+    "date": "2026-01-25 03:51:52",
+    "reps_per_set": 10,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-25 03:09:08",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-25 03:09:07",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 140,
+    "total_reps": 5,
+    "sets": 1,
+    "date": "2026-01-25 02:31:37",
+    "reps_per_set": 5,
+    "avg_spo2": 45,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 3,
+    "date": "2026-01-25 02:23:24",
+    "reps_per_set": 3,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 3,
+    "date": "2026-01-25 02:23:23",
+    "reps_per_set": 3,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 3,
+    "date": "2026-01-25 02:20:45",
+    "reps_per_set": 3,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 3,
+    "date": "2026-01-25 02:20:45",
+    "reps_per_set": 3,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-24 16:43:37",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 5,
+    "date": "2026-01-24 16:43:36",
+    "reps_per_set": 5,
+    "avg_spo2": 0,
+    "exercise": "bicep_curl"
+  },
+  {
+    "avg_hr": 0,
+    "sets": 1,
+    "total_reps": 1,
+    "date": "2026-01-24 16:41:16",
+    "reps_per_set": 1,
+    "avg_spo2": 0,
+    "exercise": "test_exercise"
+  }
+]

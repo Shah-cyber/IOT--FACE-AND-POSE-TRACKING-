@@ -1,0 +1,74 @@
+st:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4980
+load:0x40078000,len:16612
+load:0x40080400,len:3500
+entry 0x400805b4
+
+
+=================================
+ESP32 Smart Posture System v1.0
+=================================
+
+[1/4] Initializing OLED...
+I2C Scanner scanning...
+I2C device found at address 0x3C
+I2C device found at address 0x57
+I2C Scan done.
+
+=== SERVO INIT ===
+[Tracking] Initializing Servo...
+[Tracking] Using SERVO_PIN: 13
+                              ✓ Servo attached successfully
+✓ Servo Initialized at 90.0 deg (PIN 13)
+                                        [Tracking] Testing servo movement...
+  → Moving to 70° (left)...
+  → Moving to 110° (right)...
+  → Returning to 90° (center)...
+✓ Servo test complete - if you didnt see movement, check hardware!
+  - Verify servo is connected to PIN 13
+  - Verify servo has 5V power
+  - Verify servo ground is connected
+=== SERVO INIT DONE ===
+
+[Buzzer] Passive Buzzer (KY-006) Initialized on GPIO 27
+[Input] Initializing Button on GPIO 4
+
+
+=== GY-MAX30100 Pulse Sensor Init ===
+Attempting to initialize MAX30100...
+✅ SUCCESS: MAX30100 initialized!
+   ✓ IR LED current: 50mA (MAXIMUM)
+   ✓ Sensor configured for maximum sensitivity
+   Beat detection callback registered
+   ⚠️ IMPORTANT: Place finger FIRMLY on sensor
+   ⚠️ Wait 10-30 seconds for first reading
+   ⚠️ Keep finger still and maintain good contact
+[3/4] Connecting to WiFi...
+.
+ ✓ WiFi Connected!
+IP Address: 192.168.137.50
+[4/4] Setting up HTTP server...
+✓ HTTP Server Started!
+
+=================================
+READY! Send commands to:
+http://192.168.137.50
+=================================
+
+[4.5/4] Starting WebSocket server (tracking)...
+✓ WebSocket Server Started on port 81!
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+   💡 TIPS: Place finger FIRMLY on sensor, keep STILL, wait 10-30 seconds
+   💡 Check: Finger covering both red and IR LEDs, no gaps
+
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact
+[Pulse] Raw: BPM=0.0 SpO2=0.0% | Valid: BPM=NO SpO2=NO | Stored: HR=0 SpO2=0 | ⚠️ No finger detected or poor contact

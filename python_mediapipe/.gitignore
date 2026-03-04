@@ -1,0 +1,28 @@
+# Firebase Configuration (contains sensitive credentials)
+firebase_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv_*/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+history.json  # Optional: exclude if using Firebase only
+*.log
